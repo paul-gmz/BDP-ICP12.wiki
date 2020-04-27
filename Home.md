@@ -1,6 +1,6 @@
 # ICP 12 (Graph Frames & GraphX)
 ## Introduction
-Graph processing is an important aspect of analysis that applies to a lot of use cases. In this ICP, I worked on GraphFrames. I created Graph Frames with vertices and edges. We also performed various actions on the graph like motif finding that refers to searching for structural patterns in a graph and eventually saved it to a file.
+Graph processing is an important aspect of analysis that applies to a lot of use cases. In this ICP, I worked on GraphFrames. I created Graph Frames with vertices and edges. I also performed various actions on the graph like motif finding that refers to searching for structural patterns in a graph and eventually saved it to a file.
 
 ### Input
 1. Importing the datasets(station_data, trips_data) and creating DataFrames directly. 
