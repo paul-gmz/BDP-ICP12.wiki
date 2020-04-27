@@ -23,6 +23,17 @@ Graph processing is an important aspect of analysis that applies to a lot of use
 ![](https://github.com/paul-gmz/BDP-ICP12/blob/master/Documentation/10.PNG)
 1. Motif findings. Below code searches vertices connected by edges.
 ![](https://github.com/paul-gmz/BDP-ICP12/blob/master/Documentation/11.PNG)
+
+Bonus
+1. Displays vertex degree
+![](https://github.com/paul-gmz/BDP-ICP12/blob/master/Documentation/b1.PNG)
+1. Most common destinations in the dataset from location to location. It is basically grouping by src and dst and counting the number of trips from same station A to B and displaying the top 10.
+![](https://github.com/paul-gmz/BDP-ICP12/blob/master/Documentation/b2.PNG) 
+1. Display stations with the highest ratio of in degrees but fewest out degrees. Joining inDeg and outDeg DFs on id and creating a new col of the ratio of inDeg & OutDeg and displaying the top 10
+![](https://github.com/paul-gmz/BDP-ICP12/blob/master/Documentation/b3.PNG)
+1. Saving graphs to a file
+![](https://github.com/paul-gmz/BDP-ICP12/blob/master/Documentation/b4.PNG)
+
 ### Output
 * Displays output of two DataFrames that's been created in the 1st step.
 ![](https://github.com/paul-gmz/BDP-ICP12/blob/master/Documentation/1_out.PNG)
@@ -43,6 +54,16 @@ Graph processing is an important aspect of analysis that applies to a lot of use
 * Output of step 10.
 ![](https://github.com/paul-gmz/BDP-ICP12/blob/master/Documentation/11_out.PNG)
 
+
+Bonus
+* Displays vertex degree of the graphFrame
+![](https://github.com/paul-gmz/BDP-ICP12/blob/master/Documentation/b1_out.PNG)
+* Most common destination from location to location
+![](https://github.com/paul-gmz/BDP-ICP12/blob/master/Documentation/b2_out.PNG)
+* Display stations with the highest ratio of in degrees but fewest out degrees.
+![](https://github.com/paul-gmz/BDP-ICP12/blob/master/Documentation/b3_out.PNG)
+* Saved to a file
+![](https://github.com/paul-gmz/BDP-ICP12/blob/master/Documentation/b4_out.PNG)
 
 ## Issues/Limitation
 I haven't encountered any issues in this ICP. It wasn't very complicated and went pretty smooth.  
